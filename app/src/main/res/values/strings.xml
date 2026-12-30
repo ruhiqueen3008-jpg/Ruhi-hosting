@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GitHubNext</string>
+    <string name="upload_channel_name">GitHubNext Transfers</string>
+    <string name="upload_channel_description">Background ZIP extraction and atomic commit upload progress</string>
+</resources>
